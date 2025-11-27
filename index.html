@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Hospital</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Slick Link -->
+    <link rel="stylesheet" href="./slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="./slick-1.8.1/slick/slick-theme.css">
+    <!-- Font CSS -->
+    <link rel="stylesheet" href="./Fonts/hospital-website.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <!-- Main css  -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <!-- main head section  -->
+    <section class="main-head">
+        <div class="container-fluid">
+            <div class="top-first">
+                <a href="javascript:void(0)" class="text">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry
+                </a>
+                <div class="line-text">
+                    <a href="javascript:void(0)" class="emergency-no">
+                        Emergency No: 1066
+                    </a>
+                    <div class="line">
+                        <hr class="ln">
+                    </div>
+                    <a href="javascript:void(0)" class="lifeline">
+                        Lifeline: +91 00000 00000
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Header section  -->
+
+    <section class="header">
+        <div class="container-fluid">
+            <div class="logo-bar">
+                <div class="logo-search">
+                    <a href="javascript:void(0)" class="logo">
+                        <span class="h">H</span>ospital
+                    </a>
+                    <div class="search">
+                        <div class="search-logo">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <input type="text" class="form-control search-text" placeholder="Search Hospital or Doctor"
+                            name="search">
+                    </div>
+                </div>
+
+                <div class="side-bar">
+                    <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#side"><i class="fa-solid fa-bars"></i></button>
+                    <div class="offcanvas offcanvas-start" id="side">
+                        <div class="offcanvas-header">
+                            <div></div>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Proctology<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Laparoscopy<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Gynaecology<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">ENT<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Urology<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Vascular<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Aesthetics<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Orthopedics<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Ophthalmology<i
+                                        class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Fertility<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Dentistry<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn dropdown-toggle"
+                                    data-bs-toggle="dropdown">Dentistry<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn patients dropdown-toggle"
+                                    data-bs-toggle="dropdown">For Patients<i
+                                        class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown link-dd">
+                                <button type="button" class="com-btn side-btn about dropdown-toggle"
+                                    data-bs-toggle="dropdown">About Us<i class="fa-solid fa-angle-down"></i></button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                                </ul>
+                            </div>
+                            <a href="javascript:void(0)" type="button" class="com-btn ahmedabad side-ah dropdown-toggle"
+                                data-bs-toggle="dropdown">Ahmedabad<i class="fa-solid fa-location-dot"></i></a>
+                            <a href="javascript:void(0)" type="button" class="com-btn book side-ah dropdown-toggle"
+                                data-bs-toggle="dropdown">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appoint">
+                    <div class="dropdown link-dd">
+                        <button type="button" class="com-btn patients dropdown-toggle"
+                            data-bs-toggle="dropdown">For Patients<i class="fa-solid fa-angle-down"></i></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown link-dd">
+                        <button type="button" class="com-btn about dropdown-toggle"
+                            data-bs-toggle="dropdown">About Us<i class="fa-solid fa-angle-down"></i></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                            <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                        </ul>
+                    </div>
+                    <a href="javascript:void(0)" type="button" class="com-btn ahmedabad dropdown-toggle"
+                        data-bs-toggle="dropdown">Ahmedabad<i class="fa-solid fa-location-dot"></i></a>
+                    <a href="javascript:void(0)" type="button" class="com-btn book dropdown-toggle"
+                        data-bs-toggle="dropdown">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Navbar section  -->
+
+    <section class="navbar main-nav">
+        <div class="container-fluid cf">
+
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Proctology<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Laparoscopy<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Gynaecology<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">ENT<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Urology<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Vascular<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Aesthetics<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Orthopedics<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Ophthalmology<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Fertility<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Dentistry<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+            <div class="dropdown link-dd">
+                <button type="button" class="com-btn dropdown-toggle"
+                    data-bs-toggle="dropdown">Dentistry<i class="fa-solid fa-angle-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 1</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 2</a></li>
+                    <li><a class="dropdown-item" href="javascript:void(0)">Link 3</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- First Carousel  -->
+
+    <section class="first-carousel">
+        <div class="first-slider main-slider">
+            <div class="main-class">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="carousel-text">
+                                <div class="main-text">
+                                    Arthritis pain? Diabetes?
+                                    Chronic Pain?
+                                </div>
+                                <div class="sub-text comn-sub-text col-xxl-9">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy
+                                    text ever since the 1500s.
+                                </div>
+                                <div class="price">
+                                    <div class="only">Only At</div>
+                                    <div class="rs">Rs.700/-</div>
+                                </div>
+                                <a href="javascript:void(0)" class="book-now" type="submit">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 cr-photo">
+                            <div class="carousel-photo">
+                                <div class="hospital">Over <span class="hdp">100+</span> Hospitals</div>
+                                <div class="doc">
+                                    <div class="sm-image">
+                                        <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                    </div>
+                                    <div class="text-doc">
+                                        Over <span class="tk">10k+</span> Doctors
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-class item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="carousel-text">
+                                <div class="main-text">
+                                    Arthritis pain? Diabetes?
+                                    Chronic Pain?
+                                </div>
+                                <div class="sub-text comn-sub-text col-xxl-9">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy
+                                    text ever since the 1500s.
+                                </div>
+                                <div class="price">
+                                    <div class="only">Only At</div>
+                                    <div class="rs">Rs.700/-</div>
+                                </div>
+                                <a href="javascript:void(0)" class="book-now" type="submit">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 cr-photo">
+                            <div class="carousel-photo">
+                                <div class="hospital">Over <span class="hdp">100+</span> Hospitals</div>
+                                <div class="doc">
+                                    <div class="sm-image">
+                                        <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                    </div>
+                                    Over <span class="tk">10k+</span> Doctors
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-class item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="carousel-text">
+                                <div class="main-text">
+                                    Arthritis pain? Diabetes?
+                                    Chronic Pain?
+                                </div>
+                                <div class="sub-text comn-sub-text col-xxl-9">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy
+                                    text ever since the 1500s.
+                                </div>
+                                <div class="price">
+                                    <div class="only">Only At</div>
+                                    <div class="rs">Rs.700/-</div>
+                                </div>
+                                <a href="javascript:void(0)" class="book-now" type="submit">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 cr-photo">
+                            <div class="carousel-photo">
+                                <div class="hospital">Over <span class="hdp">100+</span> Hospitals</div>
+                                <div class="doc">
+                                    <div class="sm-image">
+                                        <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                    </div>
+                                    Over <span class="tk">10k+</span> Doctors
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-class item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="carousel-text">
+                                <div class="main-text">
+                                    Arthritis pain? Diabetes?
+                                    Chronic Pain?
+                                </div>
+                                <div class="sub-text comn-sub-text col-xxl-9">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy
+                                    text ever since the 1500s.
+                                </div>
+                                <div class="price">
+                                    <div class="only">Only At</div>
+                                    <div class="rs">Rs.700/-</div>
+                                </div>
+                                <a href="javascript:void(0)" class="book-now" type="submit">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 cr-photo">
+                            <div class="carousel-photo">
+                                <div class="hospital">Over <span class="hdp">100+</span> Hospitals</div>
+                                <div class="doc">
+                                    <div class="sm-image">
+                                        <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                    </div>
+                                    Over <span class="tk">10k+</span> Doctors
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-class item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="carousel-text">
+                                <div class="main-text">
+                                    Arthritis pain? Diabetes?
+                                    Chronic Pain?
+                                </div>
+                                <div class="sub-text comn-sub-text col-xxl-9">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy
+                                    text ever since the 1500s.
+                                </div>
+                                <div class="price">
+                                    <div class="only">Only At</div>
+                                    <div class="rs">Rs.700/-</div>
+                                </div>
+                                <a href="javascript:void(0)" class="book-now" type="submit">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 cr-photo">
+                            <div class="carousel-photo">
+                                <div class="hospital">Over <span class="hdp">100+</span> Hospitals</div>
+                                <div class="doc">
+                                    <div class="sm-image">
+                                        <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                    </div>
+                                    Over <span class="tk">10k+</span> Doctors
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider fs-slider">  
+            <div class="slide-main">
+                <div class="first-cr-dots"></div>
+            </div>
+            <div class="slide-main item">
+                <div class="first-cr-dots"></div>
+            </div>
+            <div class="slide-main item">
+                <div class="first-cr-dots"></div>
+            </div>
+            <div class="slide-main item">
+                <div class="first-cr-dots"></div>
+            </div>
+            <div class="slide-main item">
+                <div class="first-cr-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Section -->
+
+    <section class="medical">
+        <div class="container cont">
+            <div class="text">
+                <div class="main-text comn-head">Medical Specialities</div>
+                <div class="sub-text col-lg-7 comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                    industry. Lorem
+                    Ipsum has been the industry's standard dummy text ever since the 1500s.
+                </div>
+            </div>
+            <div class="row rw">
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon4.svg" alt="Heart-Beat">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Cardiology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon5.svg" alt="Mind">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Neurology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon6.svg" alt="body">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Gastroenterology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon7.svg" alt="leg">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Orthopaedic</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/oncology.svg" alt="adv">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Oncology</div>
+                    </div>  
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 fs-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon9.svg" alt="Gynecology">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Gynecology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 sec-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/skin-allergy.svg" alt="skin-allergy">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Dermatology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 sec-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon11.svg" alt="eye">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Ophthalmology</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 third-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon12.svg" alt="body">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Pediatrics</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 forth-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon13.svg" alt="teeth">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Dentistry</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6 last-col">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon14.svg" alt="sergory">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Plastic Surgery</div>
+                    </div>
+                </div>
+                <div class="comn-box col-xl-2 col-lg-3 col-md-4 col-6">
+                    <div class="box">
+                        <div class="image">
+                            <div class="round-one"></div>
+                            <img class="box-img" src="./Images/icon15.svg" alt="Gynecology">
+                            <div class="round-two"></div>
+                        </div>
+                        <div class="img-name comn-sub-text">Nephrology</div>
+                    </div>
+                </div>
+            </div>
+            <a href="javascript:void(0)" class="comn-bttn batton">View All Specialities</a>
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+
+    <section class="who-we-are">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 clm">
+                    <div class="main-text">
+                        <div class="text-head comn-head">Who we are?</div>
+                        <div class="sub-text comn-sub-text">
+                            <div class="sub-text-1">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                            </div>
+                            <div class="sub-text-2">Lorem Ipsum has been the industry's standard dummy text ever since
+                                the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                        </div>
+                    </div>
+                    <div class="checks">
+                        <div class="part-1 part">
+                            <div class="check comn-sub-text">
+                                <img class="check-img" class="check-img" src="./Images/check.svg" alt="check">
+                                Nulla nulla erat, gravida at leo
+                            </div>
+                            <div class="check comn-sub-text">
+                                <img class="check-img" src="./Images/check.svg" alt="check">
+                                Amet minim mollit no duis deserut
+                            </div>
+                            <div class="check comn-sub-text">
+                                <img class="check-img" src="./Images/check.svg" alt="check">
+                                dolor do amet sint Velit officia
+                            </div>
+                        </div>
+                        <div class="part-2 part">
+                            <div class="check comn-sub-text">
+                                <img class="check-img" src="./Images/check.svg" alt="check">
+                                Scelerisque eleifend magna sit
+                            </div>
+                            <div class="check comn-sub-text">
+                                <img class="check-img" src="./Images/check.svg" alt="check">
+                                Pellentesque pretium elit augue
+                            </div>
+                            <div class="check comn-sub-text">
+                                <img class="check-img" src="./Images/check.svg" alt="check">
+                                Aenean in ipsum vel quam
+                            </div>
+                        </div>
+                    </div>
+                    <a class="who-btn comn-bttn" href="javascript:void(0)">Book Appointment</a>
+                    <div class="doc-3"><img class="three-doc" src="./Images/image20.png" alt="Doctors"></div>
+                </div>
+            </div>
+        </div>
+        <div class="photo">
+            <a href="javascript:void(0)" class="play-btn">
+                <img class="video-img" src="./Images/play.png" alt="Play">
+                <div class="ring-1 ring"></div>
+                <div class="ring-2 ring"></div>
+                <div class="ring-3 ring"></div>
+            </a>
+            <div class="box">
+                <div class="sm-box comn-sub-text">
+                    <p class="num">70+</p>lorem lipsum
+                </div>
+                <div class="sm-box comn-sub-text">
+                    <p class="num">30+</p>lorem lipsum
+                </div>
+                <div class="sm-box blue-box comn-sub-text">
+                    <p class="num">100+</p>lorem lipsum
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section working-doctor -->
+
+    <section class="working">
+        <div class="container cont">
+            <div class="text row">
+                <div class="main-text col-lg-6 comn-head">Lorem Lipsum</div>
+                <div class="sub-text col-xxl-6 col-lg-8 comn-sub-text">Lorem Ipsum is simply dummy text of the printing and
+                    typesetting
+                    industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+            </div>
+            <div class="carousel-doc row">
+                <div class="doc-slider">
+                    <div class="doc-carousel">
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-1">
+                                <div class="photo"><img class="pic" src="./Images/image3.jpg" alt="Doctors"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-2">
+                                <div class="photo"><img class="pic" src="./Images/image4.jpg" alt="Opration"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-3">
+                                <div class="photo"><img class="pic" src="./Images/image5.jpg" alt="Opration"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-1">
+                                <div class="photo"><img class="pic" src="./Images/image3.jpg" alt="Doctors"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-2">
+                                <div class="photo"><img class="pic" src="./Images/image4.jpg" alt="Opration"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 com-d-clm">
+                            <div class="card-doc card-3">
+                                <div class="photo"><img class="pic" src="./Images/image5.jpg" alt="Opration"></div>
+                                <div class="containt">
+                                    <div class="head">Lorem Lipsum</div>
+                                    <div class="sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting
+                                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                                        1500s,
+                                        when an unknown printer took a galley of type and scrambled it to make a type
+                                        specimen
+                                        book</div>
+                                    <a class="cont-btn" href="javascript:void(0)">Know More <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section patient  -->
+
+    <section class="patient">
+        <div class="container">
+            <div class="row f-rw">
+                <div class="col-lg-5 f-doc-ring">
+                    <div class="doctor-f">
+                        <div class="ring-3 d-ring"></div>
+                        <div class="ring-2 d-ring"></div>
+                        <div class="ring-1 d-ring"></div>
+                        <div class="photo-f">
+                            <img class="pic-f" src="./Images/image6.png" alt="F-Doctor">
+                            <div class="doc">
+                                <div class="sm-image">
+                                    <img class="mask-pic" src="./Images/icon1.png" alt="mask-pic">
+                                </div>
+                                <div class="text-doc">
+                                    Over <span class="tk">10k+</span> Lorem
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="main-text">
+                        <div class="head-text comn-head">What Our Patients Says</div>
+                        <div class="patient-carousel">
+                            <div class="space">
+                                <div class="p-text">
+                                    <div class="sub-text comn-sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting industry. Lorem Ipsum has been the industry's standard dummy text
+                                        ever since the 1500s, when an unknown printer took a galley of type and
+                                        scrambled it to make a type specimen book. It has survived not only five
+                                        centuries, but also the leap into electronic typesetting, remaining essentially
+                                        unchanged.</div>
+                                    <div class="patient-id">
+                                        <div class="p-photo"><img class="p-pic" src="./Images/test.png" alt="patient">
+                                        </div>
+                                        <div class="patient-name">John Doe</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="space item">
+                                <div class="p-text ">
+                                    <div class="sub-text comn-sub-text">Lorem Ipsum is simply dummy text of the printing and
+                                        typesetting industry. Lorem Ipsum has been the industry's standard dummy text
+                                        ever since the 1500s, when an unknown printer took a galley of type and
+                                        scrambled it to make a type specimen book. It has survived not only five
+                                        centuries, but also the leap into electronic typesetting, remaining essentially
+                                        unchanged.</div>
+                                    <div class="patient-id">
+                                        <div class="p-photo"><img class="p-pic" src="./Images/test.png" alt="patient">
+                                        </div>
+                                        <div class="patient-name">John Doe</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Doctors Section  -->
+
+    <section class="our-doc">
+        <div class="container our-content">
+            <div class="row">
+                <div class="text">
+                    <div class="main-text comn-head">Our Doctors</div>
+                    <div class="sub-text col-lg-6 comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                </div>
+            </div>
+            <div class="row our-row">
+                <div class="our-carousel slider-for">
+                    <div class="our-cards">
+                        <div class="col-sm-12 our-clm">
+                            <div class="or-card card-one">
+                                <div class="card-imag"><img class="our-pic" src="./Images/image7.png" alt="Doctor">
+                                </div>
+                                <div class="title">
+                                    <div class="head">Stephen Grider</div>
+                                    <div class="sub-title">lorem lipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="our-cards item">
+                        <div class="col-sm-12 our-clm">
+                            <div class="or-card card-two">
+                                <div class="card-imag"><img class="our-pic" src="./Images/image8.png" alt="Doctor">
+                                </div>
+                                <div class="title">
+                                    <div class="head">Stephen Grider</div>
+                                    <div class="sub-title">lorem lipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="our-cards item">
+                        <div class="col-sm-12 our-clm">
+                            <div class="or-card card-three">
+                                <div class="card-imag"><img class="our-pic" src="./Images/image9.png" alt="Doctor">
+                                </div>
+                                <div class="title">
+                                    <div class="head">Stephen Grider</div>
+                                    <div class="sub-title">lorem lipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="our-cards item">
+                        <div class="col-sm-12 our-clm">
+                            <div class="or-card card-four">
+                                <div class="card-imag"><img class="our-pic" src="./Images/image10.png" alt="Doctor">
+                                </div>
+                                <div class="title">
+                                    <div class="head">Stephen Grider</div>
+                                    <div class="sub-title">lorem lipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="our-cards item">
+                        <div class="col-sm-12 our-clm">
+                            <div class="or-card card-four">
+                                <div class="card-imag"><img class="our-pic" src="./Images/image10.png" alt="Doctor">
+                                </div>
+                                <div class="title">
+                                    <div class="head">Stephen Grider</div>
+                                    <div class="sub-title">lorem lipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider slider-nav">
+                <div class="slide-main">
+                    <div class="first-cr-dots"></div>
+                </div>
+                <div class="slide-main item">
+                    <div class="first-cr-dots"></div>
+                </div>
+                <div class="slide-main item">
+                    <div class="first-cr-dots"></div>
+                </div>
+                <div class="slide-main item">
+                    <div class="first-cr-dots"></div>
+                </div>
+                <div class="slide-main item">
+                    <div class="first-cr-dots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Ad Section  -->
+
+    <section class="mobile-ad">
+        <div class="container">
+            <div class="row mob-row">
+                <div class="col-md-6 clm-text">
+                    <div class="main-text">
+                        <div class="text-head col-xl-8 comn-head">For Better Test
+                            Download Mobile App</div>
+                        <div class="sub-text col-xl-9 comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.
+                            Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                    </div>
+                    <div class="logos">
+                        <a href="javascript:void(0)" class="android mobile"><img class="mobile-app" src="./Images/image12.png"
+                                alt="Android App"></a>
+                        <a href="javascript:void(0)" class="apple mobile"><img class="mobile-app" src="./Images/image13.png" alt="Apple App">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 ad-clm">
+                    <div class="ad-photo">
+                        <img src="./Images/image11.png" alt="Mobile Ad">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call Back Request Section  -->
+
+    <section class="request">
+        <div class="container cnt">
+            <div class="row">
+                <div class="main-text">
+                    <div class="text-head comn-head">Request a Call Back Today Now!</div>
+                    <div class="sub-text">Need some advice from our experts?</div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 clm-tele">
+                    <div class="sub-text-ph comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                    <div class="em-photo">
+                        <div class="pictures">
+                            <div class="pic-1 round-im"><img class="rnd" src="./Images/image15.png" alt="Pictures">
+                            </div>
+                            <div class="pic-2 round-im"><img class="rnd" src="./Images/image16.png" alt="Pictures">
+                            </div>
+                            <div class="pic-3 round-im"><img class="rnd" src="./Images/image17.png" alt="Pictures">
+                            </div>
+                            <div class="pic-4 round-im"><img class="rnd" src="./Images/image18.png" alt="Pictures">
+                            </div>
+                            <div class="pic-5 round-im"><img class="rnd" src="./Images/image19.png" alt="Pictures">
+                            </div>
+                        </div>
+                        <div class="tele-no col-md-7">The quickest way to get in contact is to
+                            telephone <span class="telephone">022 1234 1234</span>
+                        </div>
+                    </div>
+                    <div class="bg-photo">
+                    </div>
+                </div>
+                <div class="col-lg-6 site-form">
+                    <div class="upper-div"></div>
+                    <div class="form">
+                        <div class="call-back">Request a Call Back</div>
+                        <div class="info">
+                            <div class="name in">
+                                <div class="nm">Name<span class="star">*</span></div>
+                                <input class="input-fm" type="name" placeholder="Name">
+                            </div>
+                            <div class="mob-no in">
+                                <div class="nm">Mobile No<span class="star">*</span></div>
+                                <input class="input-fm" type="name" placeholder="Mobile No">
+                            </div>
+                            <div class="d-type in">
+                                <div class="nm">Disease Type<span class="star">*</span></div>
+                                <select class="input-fm form-select" name="disease" id="disease">
+                                    <option class="disable" value="select">Select</option>
+                                    <option value="type2">type2</option>
+                                    <option value="type3">type3</option>
+                                    <option value="type4">type4</option>
+                                </select>
+                            </div>
+                        </div>
+                        <a href="javascript:void(0)" class="request-btn">Request Now</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section  -->
+
+    <section class="blog">
+        <div class="container blog-container">
+            <div class="row ">
+                <div class="main-text">
+                    <div class="text-head">Our Blog</div>
+                    <div class="sub-text col-lg-7 comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                </div>
+            </div>
+            <div class="sec-core row">
+                <div class="one col-md-4 col-sm-6 first-blog">
+                    <div class="card cd-sec">
+                        <div class="photo">
+                            <img class="im-round" src="./Images/image3.jpg" alt="blog-1.jpg">
+                        </div>
+                        <div class="card-body c-body">
+                            <div class="cd-link">
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-calendar-day"></i></i> Feb 24th,2023
+                                </a>
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-list-check"></i>
+                                    Other
+                                </a>
+                            </div>
+                            <a href="javascript:void(0)" class="card-text tc">Offshoring 101: Demystifying your path to
+                                a successful Offshoring
+                            </a>
+                            <div class="line">
+                                <hr class="ln">
+                            </div>
+                            <div class="card-footer foot ">
+                                <a class="lk" href="javascript:void(0)">
+                                    <div>Read More</div>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="one col-md-4 col-sm-6 sec-blog">
+                    <div class="card cd-sec">
+                        <div class="photo">
+                            <img class="im-round" src="./Images/image4.jpg" alt="blog-1.jpg">
+                        </div>
+                        <div class="card-body c-body">
+                            <div class="cd-link">
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-calendar-day"></i> Feb 24th,2023
+                                </a>
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-list-check"></i>
+                                    Other</a>
+                            </div>
+                            <a href="javascript:void(0)" class="card-text tc">Offshoring 101: Demystifying your path to
+                                a successful Offshoring
+                            </a>
+                            <div class="line">
+                                <hr class="ln">
+                            </div>
+                            <div class="card-footer foot ">
+                                <a class="lk" href="javascript:void(0)">
+                                    <div>Read More</div>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="one col-md-4 col-sm-6 third-blog">
+                    <div class="card cd-sec">
+                        <div class="photo">
+                            <img class="im-round" src="./Images/image5.jpg" alt="blog-1.jpg">
+                        </div>
+                        <div class="card-body c-body">
+                            <div class="cd-link">
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-calendar-day"></i> Feb 24th,2023
+                                </a>
+                                <a href="javascript:void(0)" class="card-title cd-text"><i class="fa-solid fa-list-check"></i>
+                                    Other</a>
+                            </div>
+                            <a href="javascript:void(0)" class="card-text tc">Offshoring 101: Demystifying your path to
+                                a successful Offshoring
+                            </a>
+                            <div class="line">
+                                <hr class="ln">
+                            </div>
+                            <div class="card-footer foot ">
+                                <a class="lk  " href="javascript:void(0)">
+                                    <div>Read More</div>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer  -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="time">
+                <div class="row">
+                    <div class="col-md-4 col-sm-12 sm-collm">
+                        <div class="call sm-time">
+                            <div class="time-img"><img class="t-img" src="./Images/icon1.svg" alt="time & call"></div>
+                            <div class="detail">
+                                <div class="name">Emergency call</div>
+                                <div class="number">+91 00000 00000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-12 sm-collm">
+                        <div class="watch sm-time">
+                            <div class="time-img"><img class="t-img" src="./Images/icon2.svg" alt="time & call"></div>
+                            <div class="detail">
+                                <div class="name">Open Hours</div>
+                                <div class="number">24/7 Open</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-12 sm-collm">
+                        <div class="calender sm-time">
+                            <div class="time-img"><img class="t-img" src="./Images/icon3.svg" alt="time & call"></div>
+                            <div class="detail">
+                                <div class="name">It's So Fast & Easy</div>
+                                <div class="number">Appointment</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="line">
+        <div class="container">
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-4 foot-clm">
+                        <div class="quick-link com-sec">
+                            <div class="main-text">Quick Links</div>
+                            <div class="links">
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                            </div>
+                        </div>
+                        <div class="departments com-sec">
+                            <div class="main-text">Departments</div>
+                            <div class="links">
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                                <a class="footer-link" href="javascript:void(0)"><i
+                                        class="fa-solid fa-chevron-right"></i>Lorem Lipsum</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 foot-clm">
+                        <div class="hospital com-sec">
+                            <div class="head"><span class="h">H</span>ospital</div>
+                            <div class="sub-text comn-sub-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                is simply dummy text of the printing and typesetting industry.</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 foot-clm">
+                        <div class="location com-sec">
+                            <div class="main-text">Our Location</div>
+                            <div class="address">
+                                <a href="javascript:void(0)" class="location-i com-font">
+                                    <div class="icn"><i class="fa-solid fa-location-dot"></i></div> 20, Reynolds Neck,
+                                    North Helenaville, FV77 8WS
+                                </a>
+                                <a href="javascript:void(0)" class="mob com-font">
+                                    <div class="icn"><i class="fa-solid fa-mobile-screen"></i></div> +91 00000 00000
+                                </a>
+                                <a href="javascript:void(0)" class="mail com-font">
+                                    <div class="icn"><i class="fa-regular fa-envelope"></i></div> info@website.com
+                                </a>
+                            </div>
+                            <div class="icons">
+                                <a href="javascript:void(0)" class="facebook social"><i
+                                        class="fa-brands fa-facebook"></i></a>
+                                <a href="javascript:void(0)" class="insta social"><i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a href="javascript:void(0)" class="whatsapp social"><i
+                                        class="fa-brands fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="line">
+        <div class="container">
+            <div class="rights">
+                <div class="copy">© 2023 - Hospital. All Rights Reserved.</div>
+                <div class="twt">Developed By TWT.</div>
+            </div>
+        </div>
+    </footer>
+    <!-- jquery script  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Bootstrap script  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- fontawsome script   -->
+    <script src="https://kit.fontawesome.com/21c0a917f3.js" crossorigin="anonymous"></script>
+    <!-- slick script  -->
+    <script src="./slick-1.8.1/slick/slick.js"></script>
+    <script src="./slick-1.8.1/slick/slick.min.js"></script>
+    <!-- main script  -->
+    <script src="./javascript/hospital.js"></script>
+</body>
+</html>
